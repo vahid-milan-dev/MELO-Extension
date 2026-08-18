@@ -1,3 +1,8 @@
+<h2 align="center">MELO Preview</h2>
+
+<p align="center">
+  <img src="screenshots/melo-preview.png" alt="MELO Extension Preview" width="900">
+</p>
 # ＭΞｌO — Cyber New Tab
 
 A fast, compact, local-first Chrome New Tab replacement and bookmark manager built with Manifest V3, vanilla JavaScript, CSS, `chrome.storage.local`, and the Chrome Bookmarks API.
@@ -31,8 +36,3 @@ No build step or dependencies are required.
 
 ## Data
 User-created data is stored locally in `chrome.storage.local`. Chrome bookmarks are read through `chrome.bookmarks` and are never modified or deleted.
-<h2 align="center">MELO Preview</h2>
-
-<p align="center">
-  <img src="screenshots/melo-preview.png" alt="MELO Extension Preview" width="900">
-</p>
