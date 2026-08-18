@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ＭΞｌO — Cyber New Tab",
+  "version": "1.2.0",
+  "description": "A fast, compact cyber-style New Tab and local bookmark manager.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage",
+    "bookmarks",
+    "favicon"
+  ],
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "48": "assets/icons/icon48.png",
+      "128": "assets/icons/icon128.png"
+    }
+  }
+}
